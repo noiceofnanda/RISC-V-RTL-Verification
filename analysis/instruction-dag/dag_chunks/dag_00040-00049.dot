@@ -1,0 +1,24 @@
+digraph InstructionDAG {
+  rankdir=TB;
+  node [shape=box, style=rounded, fontsize=10];
+  edge [fontsize=9];
+
+  inst_40 [label="ID:40\nPC:0x800011a0\nRd:x8", fillcolor= lightgreen, style=filled];
+  inst_41 [label="ID:41\nPC:0x800011a4\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_42 [label="ID:42\nPC:0x800011a8\nRd:x4", fillcolor=lightyellow, style=filled];
+  inst_43 [label="ID:43\nPC:0x800011ac\nRd:x12", fillcolor=lightyellow, style=filled];
+  inst_44 [label="ID:44\nPC:0x800011b0\nRd:x9", fillcolor= lightgreen, style=filled];
+  inst_45 [label="ID:45\nPC:0x800011b4\nRd:x8", fillcolor=lightyellow, style=filled];
+  inst_46 [label="ID:46\nPC:0x800011dc\nRd:x10", fillcolor= lightgreen, style=filled];
+  inst_47 [label="ID:47\nPC:0x800011e0\nRd:x17", fillcolor=lightyellow, style=filled];
+  inst_48 [label="ID:48\nPC:0x800011d0\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_49 [label="ID:49\nPC:0x800011d4\nRd:x9", fillcolor= lightgreen, style=filled];
+
+  inst_40 -> inst_41 [label="RAW"];
+  inst_42 -> inst_44 [label="WAR"];
+  inst_41 -> inst_45 [label="RAW/WAR"];
+  inst_44 -> inst_46 [label="RAW/WAR"];
+  inst_46 -> inst_47 [label="RAW"];
+  inst_45 -> inst_48 [label="RAW/WAR"];
+  inst_42 -> inst_49 [label="WAR"];
+}

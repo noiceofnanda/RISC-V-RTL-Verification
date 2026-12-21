@@ -1,0 +1,25 @@
+digraph InstructionDAG {
+  rankdir=TB;
+  node [shape=box, style=rounded, fontsize=10];
+  edge [fontsize=9];
+
+  inst_400 [label="ID:400\nPC:0x80001290\nRd:x24", fillcolor= lightgreen, style=filled];
+  inst_401 [label="ID:401\nPC:0x80001294\nRd:x11", fillcolor= lightgreen, style=filled];
+  inst_402 [label="ID:402\nPC:0x80001298\nRd:x4", fillcolor=lightyellow, style=filled];
+  inst_403 [label="ID:403\nPC:0x800012dc\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_404 [label="ID:404\nPC:0x800012e0\nRd:x20", fillcolor=lightyellow, style=filled];
+  inst_405 [label="ID:405\nPC:0x800012f4\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_406 [label="ID:406\nPC:0x800012f8\nRd:x28", fillcolor=lightyellow, style=filled];
+  inst_407 [label="ID:407\nPC:0x800012fc\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_408 [label="ID:408\nPC:0x80001300\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_409 [label="ID:409\nPC:0x80001304\nRd:x4", fillcolor=lightyellow, style=filled];
+
+  inst_401 -> inst_402 [label="RAW"];
+  inst_403 -> inst_404 [label="RAW"];
+  inst_404 -> inst_405 [label="WAR"];
+  inst_405 -> inst_406 [label="RAW"];
+  inst_404 -> inst_407 [label="WAR"];
+  inst_405 -> inst_407 [label="WAW"];
+  inst_406 -> inst_407 [label="WAR"];
+  inst_402 -> inst_409 [label="WAW"];
+}

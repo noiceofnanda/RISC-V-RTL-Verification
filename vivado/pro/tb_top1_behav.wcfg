@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_top" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="410.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="432.051 ns"></ZoomEndTime>
+      <Cursor1Time time="490.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="248"></NameColumnWidth>
+      <ValueColumnWidth column_width="98"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="95" />
+   <wvobject fp_name="/tb_top/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider729">
+      <obj_property name="label">Instruction</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">#808000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/last_pc" type="array">
+      <obj_property name="ElementShortName">last_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">last_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/u_npc/next_pc_f_o" type="array">
+      <obj_property name="ElementShortName">next_pc_f_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">next_pc_f_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider815">
+      <obj_property name="label">Fetch</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">#808000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/u_fetch/pc_f_q" type="array">
+      <obj_property name="ElementShortName">pc_f_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_f_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider730">
+      <obj_property name="label">Fetch0</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">#808000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/fetch0_instr_o" type="array">
+      <obj_property name="ElementShortName">fetch0_instr_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch0_instr_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider733">
+      <obj_property name="label">Fetch1</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">#808000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/fetch1_instr_o" type="array">
+      <obj_property name="ElementShortName">fetch1_instr_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch1_instr_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider823">
+      <obj_property name="label">Decode</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">#808000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/u_fetch/pc_d_q" type="array">
+      <obj_property name="ElementShortName">pc_d_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_d_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/fetch0_pc_o" type="array">
+      <obj_property name="ElementShortName">fetch0_pc_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch0_pc_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/fetch1_pc_o" type="array">
+      <obj_property name="ElementShortName">fetch1_pc_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fetch1_pc_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider741">
+      <obj_property name="label">Issue</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">#808000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/pc_x_q" type="array">
+      <obj_property name="ElementShortName">pc_x_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_x_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/pipe0_rd_e1_w" type="array">
+      <obj_property name="ElementShortName">pipe0_rd_e1_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">pipe0_rd_e1_w[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/issue_a_exec_w" type="logic">
+      <obj_property name="ElementShortName">issue_a_exec_w</obj_property>
+      <obj_property name="ObjectShortName">issue_a_exec_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/issue_a_lsu_w" type="logic">
+      <obj_property name="ElementShortName">issue_a_lsu_w</obj_property>
+      <obj_property name="ObjectShortName">issue_a_lsu_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/issue_b_exec_w" type="logic">
+      <obj_property name="ElementShortName">issue_b_exec_w</obj_property>
+      <obj_property name="ObjectShortName">issue_b_exec_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dual_issue_w" type="logic">
+      <obj_property name="ElementShortName">dual_issue_w</obj_property>
+      <obj_property name="ObjectShortName">dual_issue_w</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider832">
+      <obj_property name="label">Pipe0</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">#808000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/u_pipe0_ctrl/pc_e1_q" type="array">
+      <obj_property name="ElementShortName">pc_e1_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_e1_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/u_pipe0_ctrl/pc_e2_q" type="array">
+      <obj_property name="ElementShortName">pc_e2_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_e2_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/u_pipe0_ctrl/pc_wb_q" type="array">
+      <obj_property name="ElementShortName">pc_wb_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_wb_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider838">
+      <obj_property name="label">Pipe1</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">#808000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/u_pipe1_ctrl/pc_e1_q" type="array">
+      <obj_property name="ElementShortName">pc_e1_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_e1_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/u_pipe1_ctrl/pc_e2_q" type="array">
+      <obj_property name="ElementShortName">pc_e2_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_e2_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/u_pipe1_ctrl/pc_wb_q" type="array">
+      <obj_property name="ElementShortName">pc_wb_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_wb_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/u_pipe1_ctrl/result_e2_q" type="array">
+      <obj_property name="ElementShortName">result_e2_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">result_e2_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/u_pipe1_ctrl/rd_wb_o" type="array">
+      <obj_property name="ElementShortName">rd_wb_o[4:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_wb_o[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/u_pipe0_ctrl/result_e2_q" type="array">
+      <obj_property name="ElementShortName">result_e2_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">result_e2_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/u_pipe0_ctrl/result_wb_q" type="array">
+      <obj_property name="ElementShortName">result_wb_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">result_wb_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/fetch0_instr_lsu_o" type="logic">
+      <obj_property name="ElementShortName">fetch0_instr_lsu_o</obj_property>
+      <obj_property name="ObjectShortName">fetch0_instr_lsu_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/fetch1_instr_lsu_o" type="logic">
+      <obj_property name="ElementShortName">fetch1_instr_lsu_o</obj_property>
+      <obj_property name="ObjectShortName">fetch1_instr_lsu_o</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider734">
+      <obj_property name="label">Branch</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">#808000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/branch_request_i" type="logic">
+      <obj_property name="ElementShortName">branch_request_i</obj_property>
+      <obj_property name="ObjectShortName">branch_request_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/branch_pc_i" type="array">
+      <obj_property name="ElementShortName">branch_pc_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">branch_pc_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/branch_info_is_taken_i" type="logic">
+      <obj_property name="ElementShortName">branch_info_is_taken_i</obj_property>
+      <obj_property name="ObjectShortName">branch_info_is_taken_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/branch_info_is_not_taken_i" type="logic">
+      <obj_property name="ElementShortName">branch_info_is_not_taken_i</obj_property>
+      <obj_property name="ObjectShortName">branch_info_is_not_taken_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_frontend/branch_info_pc_i" type="array">
+      <obj_property name="ElementShortName">branch_info_pc_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">branch_info_pc_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/fetch0_accept_o" type="logic">
+      <obj_property name="ElementShortName">fetch0_accept_o</obj_property>
+      <obj_property name="ObjectShortName">fetch0_accept_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/fetch1_accept_o" type="logic">
+      <obj_property name="ElementShortName">fetch1_accept_o</obj_property>
+      <obj_property name="ObjectShortName">fetch1_accept_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/u_pipe0_ctrl/issue_csr_i" type="logic">
+      <obj_property name="ElementShortName">issue_csr_i</obj_property>
+      <obj_property name="ObjectShortName">issue_csr_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/u_pipe1_ctrl/issue_csr_i" type="logic">
+      <obj_property name="ElementShortName">issue_csr_i</obj_property>
+      <obj_property name="ObjectShortName">issue_csr_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/issue_a_ra_idx_w" type="array">
+      <obj_property name="ElementShortName">issue_a_ra_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">issue_a_ra_idx_w[4:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/issue_a_ra_value_r" type="array">
+      <obj_property name="ElementShortName">issue_a_ra_value_r[31:0]</obj_property>
+      <obj_property name="ObjectShortName">issue_a_ra_value_r[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/writeback_exec0_value_i" type="array">
+      <obj_property name="ElementShortName">writeback_exec0_value_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">writeback_exec0_value_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/issue_a_csr_w" type="logic">
+      <obj_property name="ElementShortName">issue_a_csr_w</obj_property>
+      <obj_property name="ObjectShortName">issue_a_csr_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/issue_a_div_w" type="logic">
+      <obj_property name="ElementShortName">issue_a_div_w</obj_property>
+      <obj_property name="ObjectShortName">issue_a_div_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/issue_b_csr_w" type="logic">
+      <obj_property name="ElementShortName">issue_b_csr_w</obj_property>
+      <obj_property name="ObjectShortName">issue_b_csr_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/issue_b_div_w" type="logic">
+      <obj_property name="ElementShortName">issue_b_div_w</obj_property>
+      <obj_property name="ObjectShortName">issue_b_div_w</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider750">
+      <obj_property name="label"> Execute Validity</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">#808000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/exec0_opcode_valid_o" type="logic">
+      <obj_property name="ElementShortName">exec0_opcode_valid_o</obj_property>
+      <obj_property name="ObjectShortName">exec0_opcode_valid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/exec1_opcode_valid_o" type="logic">
+      <obj_property name="ElementShortName">exec1_opcode_valid_o</obj_property>
+      <obj_property name="ObjectShortName">exec1_opcode_valid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/lsu_opcode_valid_o" type="logic">
+      <obj_property name="ElementShortName">lsu_opcode_valid_o</obj_property>
+      <obj_property name="ObjectShortName">lsu_opcode_valid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/mul_opcode_valid_o" type="logic">
+      <obj_property name="ElementShortName">mul_opcode_valid_o</obj_property>
+      <obj_property name="ObjectShortName">mul_opcode_valid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/csr_opcode_valid_o" type="logic">
+      <obj_property name="ElementShortName">csr_opcode_valid_o</obj_property>
+      <obj_property name="ObjectShortName">csr_opcode_valid_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/div_opcode_valid_o" type="logic">
+      <obj_property name="ElementShortName">div_opcode_valid_o</obj_property>
+      <obj_property name="ObjectShortName">div_opcode_valid_o</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider797">
+      <obj_property name="label">Exec 1</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">#808000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode0_opcode_o" type="array">
+      <obj_property name="ElementShortName">opcode0_opcode_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode0_opcode_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode0_pc_o" type="array">
+      <obj_property name="ElementShortName">opcode0_pc_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode0_pc_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode0_rd_idx_o" type="array">
+      <obj_property name="ElementShortName">opcode0_rd_idx_o[4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode0_rd_idx_o[4:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode0_ra_idx_o" type="array">
+      <obj_property name="ElementShortName">opcode0_ra_idx_o[4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode0_ra_idx_o[4:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/issue_a_rb_idx_w" type="array">
+      <obj_property name="ElementShortName">issue_a_rb_idx_w[4:0]</obj_property>
+      <obj_property name="ObjectShortName">issue_a_rb_idx_w[4:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode0_rb_idx_o" type="array">
+      <obj_property name="ElementShortName">opcode0_rb_idx_o[4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode0_rb_idx_o[4:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode0_ra_operand_o" type="array">
+      <obj_property name="ElementShortName">opcode0_ra_operand_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode0_ra_operand_o[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode0_rb_operand_o" type="array">
+      <obj_property name="ElementShortName">opcode0_rb_operand_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode0_rb_operand_o[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider798">
+      <obj_property name="label">Exec 2</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">#808000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode1_opcode_o" type="array">
+      <obj_property name="ElementShortName">opcode1_opcode_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode1_opcode_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode1_pc_o" type="array">
+      <obj_property name="ElementShortName">opcode1_pc_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode1_pc_o[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode1_rd_idx_o" type="array">
+      <obj_property name="ElementShortName">opcode1_rd_idx_o[4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode1_rd_idx_o[4:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode1_ra_idx_o" type="array">
+      <obj_property name="ElementShortName">opcode1_ra_idx_o[4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode1_ra_idx_o[4:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode1_rb_idx_o" type="array">
+      <obj_property name="ElementShortName">opcode1_rb_idx_o[4:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode1_rb_idx_o[4:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode1_ra_operand_o" type="array">
+      <obj_property name="ElementShortName">opcode1_ra_operand_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode1_ra_operand_o[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/opcode1_rb_operand_o" type="array">
+      <obj_property name="ElementShortName">opcode1_rb_operand_o[31:0]</obj_property>
+      <obj_property name="ObjectShortName">opcode1_rb_operand_o[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider799">
+      <obj_property name="label">Write Back</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="BkColor">#808000</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/issue_b_lsu_w" type="logic">
+      <obj_property name="ElementShortName">issue_b_lsu_w</obj_property>
+      <obj_property name="ObjectShortName">issue_b_lsu_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/issue_b_mul_w" type="logic">
+      <obj_property name="ElementShortName">issue_b_mul_w</obj_property>
+      <obj_property name="ObjectShortName">issue_b_mul_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/issue_a_mul_w" type="logic">
+      <obj_property name="ElementShortName">issue_a_mul_w</obj_property>
+      <obj_property name="ObjectShortName">issue_a_mul_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/writeback_exec0_value_i" type="array">
+      <obj_property name="ElementShortName">writeback_exec0_value_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">writeback_exec0_value_i[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/writeback_exec1_value_i" type="array">
+      <obj_property name="ElementShortName">writeback_exec1_value_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">writeback_exec1_value_i[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/writeback_mem_valid_i" type="logic">
+      <obj_property name="ElementShortName">writeback_mem_valid_i</obj_property>
+      <obj_property name="ObjectShortName">writeback_mem_valid_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/writeback_mem_value_i" type="array">
+      <obj_property name="ElementShortName">writeback_mem_value_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">writeback_mem_value_i[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/writeback_mul_value_i" type="array">
+      <obj_property name="ElementShortName">writeback_mul_value_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">writeback_mul_value_i[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/writeback_div_value_i" type="array">
+      <obj_property name="ElementShortName">writeback_div_value_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">writeback_div_value_i[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/single_issue_count" type="array">
+      <obj_property name="ElementShortName">single_issue_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">single_issue_count[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/single_issue_w" type="logic">
+      <obj_property name="ElementShortName">single_issue_w</obj_property>
+      <obj_property name="ObjectShortName">single_issue_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/stall_cycle_count" type="array">
+      <obj_property name="ElementShortName">stall_cycle_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">stall_cycle_count[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/total_cycles" type="array">
+      <obj_property name="ElementShortName">total_cycles[31:0]</obj_property>
+      <obj_property name="ObjectShortName">total_cycles[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dep_type" type="array">
+      <obj_property name="ElementShortName">dep_type[2:0]</obj_property>
+      <obj_property name="ObjectShortName">dep_type[2:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/dual_issue_count" type="array">
+      <obj_property name="ElementShortName">dual_issue_count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dual_issue_count[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/u_dut/u_issue/pipe0_mul_e1_w" type="logic">
+      <obj_property name="ElementShortName">pipe0_mul_e1_w</obj_property>
+      <obj_property name="ObjectShortName">pipe0_mul_e1_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top/inst_counter" type="array">
+      <obj_property name="ElementShortName">inst_counter[31:0]</obj_property>
+      <obj_property name="ObjectShortName">inst_counter[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+</wave_config>

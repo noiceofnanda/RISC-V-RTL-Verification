@@ -1,0 +1,19 @@
+digraph InstructionDAG {
+  rankdir=TB;
+  node [shape=box, style=rounded, fontsize=10];
+  edge [fontsize=9];
+
+  inst_620 [label="ID:620\nPC:0x8000151c\nRd:x10", fillcolor= lightgreen, style=filled];
+  inst_621 [label="ID:621\nPC:0x80001520\nRd:x6", fillcolor= lightgreen, style=filled];
+  inst_622 [label="ID:622\nPC:0x80001524\nRd:x1", fillcolor= lightgreen, style=filled];
+  inst_623 [label="ID:623\nPC:0x80000f78\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_624 [label="ID:624\nPC:0x80000f7c\nRd:x4", fillcolor=lightyellow, style=filled];
+  inst_625 [label="ID:625\nPC:0x80000fc0\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_626 [label="ID:626\nPC:0x80001528\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_627 [label="ID:627\nPC:0x800014c4\nRd:x9", fillcolor= lightgreen, style=filled];
+  inst_628 [label="ID:628\nPC:0x800014c8\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_629 [label="ID:629\nPC:0x80001420\nRd:x8", fillcolor= lightgreen, style=filled];
+
+  inst_621 -> inst_622 [label="RAW"];
+  inst_623 -> inst_624 [label="RAW"];
+}

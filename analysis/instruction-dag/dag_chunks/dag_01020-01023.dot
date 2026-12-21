@@ -1,0 +1,11 @@
+digraph InstructionDAG {
+  rankdir=TB;
+  node [shape=box, style=rounded, fontsize=10];
+  edge [fontsize=9];
+
+  inst_1020 [label="ID:1020\nPC:0x80000f44\nRd:x12", fillcolor=lightyellow, style=filled];
+  inst_1021 [label="ID:1021\nPC:0x80000f48\nRd:x10", fillcolor= lightgreen, style=filled];
+  inst_1022 [label="ID:1022\nPC:0x80000f4c\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_1023 [label="ID:1023\nPC:0x80000564\nRd:x15", fillcolor= lightgreen, style=filled];
+
+}

@@ -1,0 +1,21 @@
+digraph InstructionDAG {
+  rankdir=TB;
+  node [shape=box, style=rounded, fontsize=10];
+  edge [fontsize=9];
+
+  inst_670 [label="ID:670\nPC:0x80001298\nRd:x4", fillcolor=lightyellow, style=filled];
+  inst_671 [label="ID:671\nPC:0x800012dc\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_672 [label="ID:672\nPC:0x800012e0\nRd:x20", fillcolor=lightyellow, style=filled];
+  inst_673 [label="ID:673\nPC:0x800012f4\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_674 [label="ID:674\nPC:0x800012f8\nRd:x28", fillcolor=lightyellow, style=filled];
+  inst_675 [label="ID:675\nPC:0x800012fc\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_676 [label="ID:676\nPC:0x80001300\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_677 [label="ID:677\nPC:0x80001304\nRd:x4", fillcolor=lightyellow, style=filled];
+  inst_678 [label="ID:678\nPC:0x80001308\nRd:x24", fillcolor=lightyellow, style=filled];
+  inst_679 [label="ID:679\nPC:0x8000130c\nRd:x15", fillcolor= lightgreen, style=filled];
+
+  inst_671 -> inst_672 [label="RAW"];
+  inst_673 -> inst_674 [label="RAW"];
+  inst_670 -> inst_677 [label="WAW"];
+  inst_675 -> inst_678 [label="RAW"];
+}

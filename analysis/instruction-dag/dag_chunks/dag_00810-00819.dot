@@ -1,0 +1,21 @@
+digraph InstructionDAG {
+  rankdir=TB;
+  node [shape=box, style=rounded, fontsize=10];
+  edge [fontsize=9];
+
+  inst_810 [label="ID:810\nPC:0x80000f44\nRd:x12", fillcolor=lightyellow, style=filled];
+  inst_811 [label="ID:811\nPC:0x80000f48\nRd:x10", fillcolor= lightgreen, style=filled];
+  inst_812 [label="ID:812\nPC:0x80000f4c\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_813 [label="ID:813\nPC:0x80000564\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_814 [label="ID:814\nPC:0x80000568\nRd:x10", fillcolor= lightgreen, style=filled];
+  inst_815 [label="ID:815\nPC:0x8000056c\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_816 [label="ID:816\nPC:0x80000570\nRd:x10", fillcolor= lightgreen, style=filled];
+  inst_817 [label="ID:817\nPC:0x80000574\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_818 [label="ID:818\nPC:0x80001550\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_819 [label="ID:819\nPC:0x800014fc\nRd:x15", fillcolor= lightgreen, style=filled];
+
+  inst_811 -> inst_814 [label="RAW/WAW"];
+  inst_813 -> inst_814 [label="RAW"];
+  inst_811 -> inst_815 [label="RAW"];
+  inst_814 -> inst_815 [label="RAW"];
+}

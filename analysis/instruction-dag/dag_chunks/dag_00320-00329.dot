@@ -1,0 +1,23 @@
+digraph InstructionDAG {
+  rankdir=TB;
+  node [shape=box, style=rounded, fontsize=10];
+  edge [fontsize=9];
+
+  inst_320 [label="ID:320\nPC:0x80000574\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_321 [label="ID:321\nPC:0x800011dc\nRd:x10", fillcolor= lightgreen, style=filled];
+  inst_322 [label="ID:322\nPC:0x800011e0\nRd:x17", fillcolor=lightyellow, style=filled];
+  inst_323 [label="ID:323\nPC:0x800011e4\nRd:x6", fillcolor= lightgreen, style=filled];
+  inst_324 [label="ID:324\nPC:0x800011e8\nRd:x1", fillcolor= lightgreen, style=filled];
+  inst_325 [label="ID:325\nPC:0x800011ec\nRd:x8", fillcolor= lightgreen, style=filled];
+  inst_326 [label="ID:326\nPC:0x800011f0\nRd:x9", fillcolor= lightgreen, style=filled];
+  inst_327 [label="ID:327\nPC:0x800011f4\nRd:x10", fillcolor= lightgreen, style=filled];
+  inst_328 [label="ID:328\nPC:0x800011f8\nRd:x2", fillcolor= lightgreen, style=filled];
+  inst_329 [label="ID:329\nPC:0x800011fc\nRd:x0", fillcolor= lightgreen, style=filled];
+
+  inst_321 -> inst_322 [label="RAW"];
+  inst_323 -> inst_325 [label="WAR"];
+  inst_322 -> inst_327 [label="WAR"];
+  inst_324 -> inst_328 [label="WAR"];
+  inst_325 -> inst_328 [label="WAR"];
+  inst_326 -> inst_328 [label="WAR"];
+}

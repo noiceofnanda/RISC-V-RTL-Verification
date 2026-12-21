@@ -1,0 +1,22 @@
+digraph InstructionDAG {
+  rankdir=TB;
+  node [shape=box, style=rounded, fontsize=10];
+  edge [fontsize=9];
+
+  inst_730 [label="ID:730\nPC:0x800017e0\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_731 [label="ID:731\nPC:0x800017cc\nRd:x14", fillcolor= lightgreen, style=filled];
+  inst_732 [label="ID:732\nPC:0x800017d0\nRd:x12", fillcolor=lightyellow, style=filled];
+  inst_733 [label="ID:733\nPC:0x800017dc\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_734 [label="ID:734\nPC:0x800017e0\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_735 [label="ID:735\nPC:0x800017cc\nRd:x14", fillcolor= lightgreen, style=filled];
+  inst_736 [label="ID:736\nPC:0x800017d0\nRd:x12", fillcolor=lightyellow, style=filled];
+  inst_737 [label="ID:737\nPC:0x800017dc\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_738 [label="ID:738\nPC:0x800017e0\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_739 [label="ID:739\nPC:0x800017cc\nRd:x14", fillcolor= lightgreen, style=filled];
+
+  inst_732 -> inst_735 [label="WAR"];
+  inst_733 -> inst_735 [label="RAW"];
+  inst_732 -> inst_739 [label="WAR"];
+  inst_736 -> inst_739 [label="WAR"];
+  inst_737 -> inst_739 [label="RAW"];
+}

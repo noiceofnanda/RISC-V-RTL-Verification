@@ -1,0 +1,22 @@
+digraph InstructionDAG {
+  rankdir=TB;
+  node [shape=box, style=rounded, fontsize=10];
+  edge [fontsize=9];
+
+  inst_990 [label="ID:990\nPC:0x80001530\nRd:x14", fillcolor= lightgreen, style=filled];
+  inst_991 [label="ID:991\nPC:0x80001534\nRd:x24", fillcolor=lightyellow, style=filled];
+  inst_992 [label="ID:992\nPC:0x80001538\nRd:x13", fillcolor=lightyellow, style=filled];
+  inst_993 [label="ID:993\nPC:0x8000153c\nRd:x9", fillcolor= lightgreen, style=filled];
+  inst_994 [label="ID:994\nPC:0x80001540\nRd:x11", fillcolor= lightgreen, style=filled];
+  inst_995 [label="ID:995\nPC:0x80001544\nRd:x10", fillcolor= lightgreen, style=filled];
+  inst_996 [label="ID:996\nPC:0x80001548\nRd:x6", fillcolor= lightgreen, style=filled];
+  inst_997 [label="ID:997\nPC:0x8000154c\nRd:x1", fillcolor= lightgreen, style=filled];
+  inst_998 [label="ID:998\nPC:0x80000f40\nRd:x6", fillcolor= lightgreen, style=filled];
+  inst_999 [label="ID:999\nPC:0x80000f44\nRd:x12", fillcolor=lightyellow, style=filled];
+
+  inst_990 -> inst_991 [label="RAW"];
+  inst_993 -> inst_994 [label="RAW"];
+  inst_995 -> inst_998 [label="RAW"];
+  inst_996 -> inst_998 [label="WAW"];
+  inst_997 -> inst_998 [label="WAR"];
+}

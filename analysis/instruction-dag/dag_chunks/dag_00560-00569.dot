@@ -1,0 +1,22 @@
+digraph InstructionDAG {
+  rankdir=TB;
+  node [shape=box, style=rounded, fontsize=10];
+  edge [fontsize=9];
+
+  inst_560 [label="ID:560\nPC:0x80000568\nRd:x10", fillcolor= lightgreen, style=filled];
+  inst_561 [label="ID:561\nPC:0x8000056c\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_562 [label="ID:562\nPC:0x80000570\nRd:x10", fillcolor= lightgreen, style=filled];
+  inst_563 [label="ID:563\nPC:0x80000574\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_564 [label="ID:564\nPC:0x80001550\nRd:x0", fillcolor= lightgreen, style=filled];
+  inst_565 [label="ID:565\nPC:0x800014fc\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_566 [label="ID:566\nPC:0x80001500\nRd:x12", fillcolor=lightyellow, style=filled];
+  inst_567 [label="ID:567\nPC:0x8000152c\nRd:x15", fillcolor= lightgreen, style=filled];
+  inst_568 [label="ID:568\nPC:0x80001530\nRd:x14", fillcolor= lightgreen, style=filled];
+  inst_569 [label="ID:569\nPC:0x80001534\nRd:x24", fillcolor=lightyellow, style=filled];
+
+  inst_560 -> inst_561 [label="RAW"];
+  inst_565 -> inst_566 [label="RAW"];
+  inst_567 -> inst_568 [label="RAW"];
+  inst_567 -> inst_569 [label="WAR"];
+  inst_568 -> inst_569 [label="RAW"];
+}
